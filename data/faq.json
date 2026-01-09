@@ -1,0 +1,55 @@
+[
+  {
+    "subject": "Accounts",
+    "faqs": [
+      {
+        "question": "How do I open an account?",
+        "answer": "Visit any AwesomeBank branch to open an account. You will be required to submit one valid, photo-bearing ID with your signature and the initial deposit of the account you want to open. Check the complete list here.\nYou are required to fill up a mandatory Customer Information Form that will go with your other account requirements."
+      }
+    ]
+  },
+  {
+    "subject": "ATMs, CAMs and Branch",
+    "faqs": [
+      {
+        "question": "I lost my Card. How do I get a replacement?",
+        "answer": "Inform your company regarding your lost PayCard and you will be issued a replacement card immediately. Your company will then inform AwesomeBank about the lost card and to transfer all the remaining balance to the new PayCard."
+      }
+    ]
+  },
+  {
+    "subject": "Debit Cards",
+    "faqs": [
+      {
+        "question": "How can I get a debit card?",
+        "answer": "To get a debit card, simply open a deposit account with AwesomeBank. You may choose the following:\n\nSpark Savings Account\nRegular Savings Account\nOFW Savings Account\nSSS Pensioner Savings Account\nAccountOne\n\nYour new card may be issued on the same day you open an account."
+      }
+    ]
+  },
+  {
+    "subject": "Credit Cards",
+    "faqs": [
+      {
+        "question": "How do I apply for a credit card?",
+        "answer": "You may apply online by visiting https://apply.awesomebank.com.ph/creditcard.\nAlternatively, you can also visit any of our branches to submit an application."
+      }
+    ]
+  },
+  {
+    "subject": "AwesomeBank Online",
+    "faqs": [
+      {
+        "question": "What is AwesomeBank Online?",
+        "answer": "It is AwesomeBank’s new internet banking service that features enhanced user experience and interface, allowing customers to do various banking transactions conveniently, 24/7."
+      },
+      {
+        "question": "How do I use AwesomeBank Online?",
+        "answer": "Here are some how-to videos for the different features of AwesomeBank Online: https://awesomebank.com.ph/mbo-how-to."
+      },
+      {
+        "question": "Who can enroll in AwesomeBank Online?",
+        "answer": "AwesomeBank Online is available to individual AwesomeBank clients with:\n\nA peso or foreign currency deposit account. However, please note that if you have a joint “AND/OR” account and In-Trust-For (ITF) account, you may only use AwesomeBank Online to view your account balance and transaction history\n\nReminder: You would need the following to enroll your account in AwesomeBank Online:\n\nYour active mobile number (postpaid or prepaid) registered with us where we can send an SMS verification code\nYour active e-mail address registered with us where we can send an e-mail verification code\n\nClick here to view the step-by-step guide on how to sign-up to AwesomeBank Online.\nNote: Non-individual account types that were not mentioned above cannot be enrolled in AwesomeBank Online and the AwesomeBank App."
+      }
+    ]
+  }
+]
